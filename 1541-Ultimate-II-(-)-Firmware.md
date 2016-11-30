@@ -11,4 +11,4 @@ Note:
 With firmware 3.x, you have to select an ".u2u"-File in the filebrowser to start the update. It will not start automatically.
 
 Short for 1541 Ultimate II Plus:
-Fur the 1541 U2 Plus, .u2p ifiles are used instead of .u2u files. And there is no firmware 2.x for the 1541 U2 Plus.
+Fur the 1541 U2 Plus, .u2p files are used instead of .u2u files. And there is no firmware 2.x for the 1541 U2 Plus.
