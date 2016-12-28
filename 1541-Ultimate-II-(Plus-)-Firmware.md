@@ -1,6 +1,7 @@
 Welcome to the 1541ultimate2 wiki!
 
 Latest official release for 1541 Ultimate II: https://github.com/markusC64/1541ultimate2/releases/tag/v3.0
+
 Latest official release for 1541 Ultimate II+: https://github.com/markusC64/1541ultimate2/releases/tag/v3.0c
 
 Update Instructions:
