@@ -10,7 +10,7 @@ Update Instructions:
 
 Short for 1541 Ultimate II:
 * Copy update.bin to an SD-Card in order to update from firmware 2.x to another 2.y. Powercycle your C64 and the firmware'll install.
-* Use update.bin from official firmware relase to update a 1541 U2 to firmware 3.0 if and only if you are running firmware 2.x. This file is contained in firmware 3.0 only. To my knowledge, newer firmware versions will not contain it any more. [https://github.com/markusC64/1541ultimate2/releases/tag/v3.0]
+* Use update.bin from official firmware relase to update a 1541 U2 to firmware 3.0 if and only if you are running firmware 2.x. This file is contained in firmware 3.0 only. To my knowledge, newer firmware versions will not contain it any more. [ https://github.com/markusC64/1541ultimate2/releases/tag/v3.0 ]
 * Use *.u2u to update from Firmware 3.x to any other 3.x. In the official release, that file is usually named "update.u2u", in unoffiical releases the filename might refer to the verson. In any case, there is no need to rename it.
 * Use revert.u2u from 3.0 final release to downgrade to firmware 2.6k. From that firmware, you can update to any other 2.x firmware.
 
