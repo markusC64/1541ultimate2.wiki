@@ -18,5 +18,3 @@ Kurzform für 1541 Ultimate II:
 Hinweis: Bei Firmware 3.x müssen Sie im Dateibrowser eine ".u2u"-Datei auswählen, um das Update zu starten. Es wird nicht automatisch gestartet.
 
 Kurzform für 1541 Ultimate II Plus: Für die 1541 U2 Plus werden anstelle von .u2u-Dateien .u2p-Dateien verwendet. Und es gibt keine Firmware 2.x für den 1541 U2 Plus.
-
-Übersetzt mit www.DeepL.com/Translator
