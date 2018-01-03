@@ -12,7 +12,7 @@ Update-Anweisungen:
 Kurzform für 1541 Ultimate II:
 * Kopieren Sie update.bin auf eine SD-Karte, um von Firmware 2.x auf eine andere 2.y zu aktualisieren. Schalten Sie den C64 ein und die Firmware wird installiert.
 * Verwenden Sie update.bin von der offiziellen Firmware-Version, um einen 1541 U2 auf Firmware 3.0 zu aktualisieren, genau dann, wenn Sie Firmware 2.x verwenden. Diese Datei ist nur in der Firmware 3.0 enthalten. Meines Wissens werden neuere Firmware-Versionen sie nicht mehr enthalten. https://github.com/markusC64/1541ultimate2/releases/tag/v3.0
-* Verwenden Sie *.u2u, um von Firmware 3.x auf ein beliebiges anderes 3.x zu aktualisieren. In der offiziellen Version heißt diese Datei üblicherweise "update.u2u", in nicht offiziellen Versionen kann sich der Dateiname auf die Person beziehen. Eine Umbenennung ist in jedem Fall nicht erforderlich.
+* Verwenden Sie *.u2u, um von Firmware 3.x auf ein beliebiges anderes 3.x zu aktualisieren. In der offiziellen Version heißt diese Datei üblicherweise "update.u2u", in nicht offiziellen Versionen kann sich der Dateiname auf die Version beziehen. Eine Umbenennung ist in jedem Fall nicht erforderlich.
 * Verwenden Sie revert.u2u von 3.0 Final Release, um ein Downgrade auf Firmware 2.6k durchzuführen. Von dieser Firmware aus können Sie auf jede andere 2.x-Firmware updaten.
 
 Hinweis: Bei Firmware 3.x müssen Sie im Dateibrowser eine ".u2u"-Datei auswählen, um das Update zu starten. Es wird nicht automatisch gestartet.
