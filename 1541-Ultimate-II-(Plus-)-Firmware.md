@@ -4,7 +4,7 @@ Latest official release for 1541 Ultimate II: https://github.com/markusC64/1541u
 
 Latest official release for 1541 Ultimate II+: https://github.com/markusC64/1541ultimate2/releases/tag/v3.2
 
-Latest firmware shipped with 1541 Ultimate II+: https://github.com/markusC64/1541ultimate2/releases/tag/v3.2a
+Latest firmware to be shipped with 1541 Ultimate II+: https://github.com/markusC64/1541ultimate2/releases/tag/v3.2a
 
 
 Other (official and unofficial) firmware releases: https://github.com/markusC64/1541ultimate2/releases
