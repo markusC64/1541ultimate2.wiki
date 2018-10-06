@@ -1,10 +1,10 @@
 Welcome to the 1541ultimate2 wiki!
 
-Latest official release for 1541 Ultimate II: https://github.com/markusC64/1541ultimate2/releases/tag/v3.2
+Latest official release for 1541 Ultimate II: https://github.com/markusC64/1541ultimate2/releases/tag/v3.3
 
-Latest official release for 1541 Ultimate II+: https://github.com/markusC64/1541ultimate2/releases/tag/v3.2
+Latest official release for 1541 Ultimate II+: https://github.com/markusC64/1541ultimate2/releases/tag/v3.3
 
-Latest firmware to be shipped with 1541 Ultimate II+: https://github.com/markusC64/1541ultimate2/releases/tag/v3.2a
+Latest firmware to be shipped with 1541 Ultimate II+: https://github.com/markusC64/1541ultimate2/releases/tag/v3.3
 
 
 Other (official and unofficial) firmware releases: https://github.com/markusC64/1541ultimate2/releases
