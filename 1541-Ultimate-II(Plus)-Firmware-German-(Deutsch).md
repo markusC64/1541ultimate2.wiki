@@ -1,8 +1,8 @@
 Willkommen im 1541ultimate2 Wiki!
 
-Neueste offizielle Version für 1541 Ultimate II: https://github.com/markusC64/1541ultimate2/releases/tag/v3.6
+Neueste offizielle Version für 1541 Ultimate II: https://github.com/markusC64/1541ultimate2/releases/tag/v3.7
 
-Neueste offizielle Version für 1541 Ultimate II+: https://github.com/markusC64/1541ultimate2/releases/tag/v3.6
+Neueste offizielle Version für 1541 Ultimate II+: https://github.com/markusC64/1541ultimate2/releases/tag/v3.7
 
 
 Andere (offizielle und inoffizielle) Firmware-Versionen: https://github.com/markusC64/1541ultimate2/releases
